@@ -1,6 +1,6 @@
 ---
 name: stacks-skill
-description: "Export your dev stack as a StackStacks repo. Triggers on 'export my stack', 'create a stack', 'share my dev setup', 'generate a stackstacks repo', 'stackstacks export'. Scans AI coding harnesses for MCP servers, skills, plugins, then generates a natural-prose SKILL.md describing the desired end state."
+description: "Export your AI coding environment as a StackStacks repo. Scans installed harnesses (Claude Code, Cursor, Codex, Gemini CLI, Amp, Pi Agent, OpenClaw) for MCP servers, skills, plugins, and extensions, then generates a natural-prose SKILL.md describing the desired end state. Use when the user wants to export, create, or share their dev stack."
 ---
 
 # Export Stack
