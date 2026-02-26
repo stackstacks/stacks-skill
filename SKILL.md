@@ -1,5 +1,5 @@
 ---
-name: export-stack
+name: stacks-skill
 description: "Export your dev stack as a StackStacks repo. Triggers on 'export my stack', 'create a stack', 'share my dev setup', 'generate a stackstacks repo', 'stackstacks export'. Scans AI coding harnesses for MCP servers, skills, plugins, then generates a natural-prose SKILL.md describing the desired end state."
 ---
 
